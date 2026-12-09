@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "maintenance": true,
+  "version": "1.8",
+  "maintenance": false,
   "maintenance_message": "We Are Updating Our Server. It Will Be Back in Few Hours.",
   "lib_url": "https://github.com/diniiosofficial/ONLINELOADER/releases/download/Join/libLGC.so"
 }
